@@ -1,0 +1,10 @@
+{
+  // Configurazione per Cloudflare Workers (sito statico, nessun codice server).
+  // Il nome deve coincidere con il Worker esistente su Cloudflare.
+  "name": "anounce-it",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
