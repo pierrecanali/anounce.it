@@ -14,5 +14,4 @@ Hero · Ultima uscita (copertina, link alle piattaforme, tracklist) · Live · B
 Tutti i testi, la copertina, le date live, l'email e i link `href="#"` sono segnaposto.
 
 ## Pubblicazione
-GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
-Per il dominio `anounce.it` aggiungere un file `CNAME` e configurare i record DNS indicati da GitHub.
+Il sito è servito da Cloudflare Workers (Worker `anounce-it`, configurazione in `wrangler.jsonc`), collegato a questo repo: ogni push su `main` viene pubblicato automaticamente su https://anounce.it.
